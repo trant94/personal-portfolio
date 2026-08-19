@@ -59,15 +59,7 @@ const projects =[
     image: "/projects/Portfolio.png",
     tags: ["Tailwind, React, Javascript"],
     githubUrl: "https://github.com/COMPENG-2SH4-F2025/course-project-i-t"
-},  
-// {id: 6, 
-//     title: "Penny Wise",
-//     description: "Hackathon",
-//     image: "/projects/snake game.png",
-//     tags: ["Swift"],
-//     githubUrl: "https://github.com/COMPENG-2SH4-F2025/course-project-i-t"
-// },  
-
+}
 
 
     

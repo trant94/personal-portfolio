@@ -13,9 +13,8 @@ export const AboutSection =() => {
                 <div className = "space-y-5"> 
                     <h3> Passionate Computer Engineering Student </h3>
                     <p className = "text-muted-foreground"> 
-                    With 2 year of university experience, I have enriched myself with 
-                    valuable skills that can be used for designing webs, creating 
-                    a simple snake game used C++, or making a program to filter the data 
+                    Over two years of university study, I have enriched myself with 
+                    hands-on experience in circuit analysis, developing a Snake game with OOD principle, and building a LIDAR-based 3D scanner.
 
                     </p>
                     <p className = "text-muted-foreground"> 
@@ -26,13 +25,13 @@ export const AboutSection =() => {
                             Get in Touch
                         </a>
 
-                        <a
+                        {/* <a
                          href = "https://www.youtube.com/watch?v=ifOJ0R5UQOc&t=5443s"
                          className = "px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
                             >
                             Download CV
 
-                        </a>
+                        </a> */}
                         
 
 

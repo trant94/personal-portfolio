@@ -14,7 +14,7 @@ export const HeroSection = () => {
 
                     </h1>
                     <p>
-                        An aspiring computer engineering student who still doesn't have any co-ops yet!!!
+                        Third-year aspiring Computer Engineering student with hands-on experience in circuit analysis, structured software development, and embedded hardware projects. I am eager to turn my technical knowledge into practical engineering solutions.
                     </p>
                     <div className="pt-4 opacity-0 animate-fade-in-delay-4"> 
                         <a href = "#projects" className ="cosmic-button" >
