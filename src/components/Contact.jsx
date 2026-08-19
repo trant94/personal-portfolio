@@ -59,13 +59,13 @@ export const Contact = () =>{
                             </div>
                             <div>
                                 <h4 className="font-medium"> PhoneNumbers </h4>
-                                <a
+                                {/* <a
                                     href ="tel:+123456"
                                     className ="text-muted-foreground hover:text-primary transition-colors"
                                 >
 
                                         90121321421
-                                </a>
+                                </a> */}
                             </div>
 
                             
